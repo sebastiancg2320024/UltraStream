@@ -1,0 +1,24 @@
+ULTRASTREAM - ACTIVIDAD 2 (INTEGRACIÓN DE CSS EN LARAVEL)
+
+Contenido:
+- routes/web.php: rutas para catálogo, login y panel administrativo.
+- resources/views/ultrastream/: páginas Blade de UltraStream.
+- public/css/: estilos originales del diseño.
+- public/js/: JavaScript del catálogo y formulario de acceso demostrativo.
+- public/img/: imágenes y logotipos.
+
+INSTRUCCIONES:
+1. Haz una copia de seguridad de tu carpeta C:\ultrastream.
+2. Copia las carpetas/archivos de este ZIP dentro de C:\ultrastream, conservando la misma estructura y aceptando reemplazar routes/web.php.
+3. En CMD abre C:\ultrastream y ejecuta:
+   php artisan optimize:clear
+   php artisan serve
+4. Abre:
+   http://127.0.0.1:8000/       Catálogo
+   http://127.0.0.1:8000/login  Acceso demostrativo
+   http://127.0.0.1:8000/admin  Panel demostrativo
+
+IMPORTANTE:
+- No reemplaces tu archivo .env con ninguno de los ZIP anteriores. Conserva el .env de tu equipo.
+- El formulario de login y el panel administrativo siguen siendo prototipos visuales; todavía no autentican usuarios ni guardan servicios en MySQL.
+- El archivo original de la primera actividad no se modifica.

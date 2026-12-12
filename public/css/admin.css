@@ -1,0 +1,369 @@
+.admin-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      ellipse at 50% 20%,
+      rgba(112, 55, 190, 0.12),
+      transparent 45%
+    ),
+    var(--bg);
+}
+
+/* Encabezado del inicio de sesión */
+.login-header {
+  min-height: 100px;
+  height: 100px;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  width: 300px;
+  height: 82px;
+  overflow: hidden;
+}
+
+.login-brand img {
+  display: block;
+  width: 300px;
+  height: 82px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.auth-wrap {
+  min-height: calc(100vh - 88px);
+  display: grid;
+  place-items: center;
+  padding: 35px 16px;
+}
+.auth-card {
+  width: min(440px, 100%);
+  padding: 34px;
+  border: 1px solid var(--line);
+  border-radius: 22px;
+  background: linear-gradient(145deg, #19162d, #100f1c);
+  box-shadow: var(--shadow);
+}
+.auth-icon {
+  width: 58px;
+  height: 58px;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+  font-size: 27px;
+  color: #e1caff;
+  background: rgba(155, 77, 255, 0.18);
+  border: 1px solid var(--line);
+  margin-bottom: 22px;
+}
+.auth-card h1 {
+  font-size: 27px;
+  margin: 7px 0;
+}
+.auth-intro,
+.auth-footnote {
+  font-size: 12px;
+  color: var(--muted);
+}
+.auth-card form {
+  margin-top: 25px;
+}
+.auth-card form > label:not(.remember) {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  margin: 16px 0 7px;
+}
+.auth-card input:not([type="checkbox"]) {
+  width: 100%;
+  padding: 13px 14px;
+  border: 1px solid rgba(177, 124, 255, 0.25);
+  border-radius: 10px;
+  background: #0b0a14;
+  color: #fff;
+  outline: none;
+  font-size: 12px;
+}
+.auth-card input:focus {
+  border-color: #b66aff;
+  box-shadow: 0 0 0 3px rgba(155, 77, 255, 0.12);
+}
+.password-field {
+  position: relative;
+}
+.password-field button {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: 0;
+  color: #c78aff;
+  cursor: pointer;
+}
+.remember {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 15px 0;
+  color: var(--muted);
+  font-size: 11px;
+}
+.submit-login {
+  width: 100%;
+  margin-top: 7px;
+}
+.form-message {
+  font-size: 11px;
+  margin-top: 13px;
+}
+.form-message.info {
+  color: #cba2ff;
+}
+.auth-footnote {
+  text-align: center;
+  margin-top: 22px;
+}
+.prototype-note {
+  font-size: 10px;
+  line-height: 1.6;
+  color: #8b849e;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+  padding-top: 14px;
+  margin-top: 18px;
+}
+.admin-layout {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  min-height: calc(100vh - 88px);
+}
+.admin-sidebar {
+  background: #0c0b17;
+  border-right: 1px solid var(--line);
+  padding: 30px 17px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.admin-sidebar > .eyebrow {
+  padding: 0 12px 12px;
+}
+.admin-nav {
+  padding: 12px;
+  border-radius: 10px;
+  color: #bcb6cf;
+  font-size: 12px;
+}
+.admin-nav:hover,
+.admin-nav.active {
+  background: rgba(155, 77, 255, 0.17);
+  color: #fff;
+}
+.admin-main {
+  padding: 38px clamp(18px, 4vw, 55px);
+  min-width: 0;
+}
+.admin-main h1 {
+  font-size: 30px;
+  margin: 8px 0;
+}
+.admin-subtitle {
+  font-size: 12px;
+  color: var(--muted);
+}
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 15px;
+  margin: 28px 0;
+}
+.stat-card,
+.admin-panel {
+  background: linear-gradient(145deg, #17152a, #100f1d);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 20px;
+}
+.stat-card span,
+.stat-card small {
+  display: block;
+  color: var(--muted);
+  font-size: 10px;
+}
+.stat-card strong {
+  display: block;
+  font-size: 28px;
+  margin: 8px 0;
+  color: #d49aff;
+}
+.stat-card .stat-status {
+  font-size: 20px;
+}
+.admin-panel {
+  margin: 18px 0;
+}
+.panel-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+.admin-panel h2 {
+  font-size: 17px;
+}
+.panel-heading p {
+  font-size: 11px;
+  color: var(--muted);
+}
+.panel-heading button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.table-scroll {
+  overflow-x: auto;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  white-space: nowrap;
+}
+th,
+td {
+  padding: 13px 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+  font-size: 11px;
+}
+th {
+  color: #a99fbd;
+  font-weight: 600;
+}
+td {
+  color: #eee9f8;
+}
+.table-status {
+  color: #69dfa9;
+  font-size: 10px;
+}
+.category-list {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-top: 15px;
+}
+.category-list span {
+  padding: 9px 14px;
+  border-radius: 999px;
+  background: rgba(155, 77, 255, 0.13);
+  border: 1px solid var(--line);
+  font-size: 11px;
+  color: #dec5ff;
+}
+@media (max-width: 700px) {
+  .login-header {
+    height: 82px;
+    min-height: 82px;
+    padding: 8px 16px;
+  }
+  .login-brand {
+    width: 210px;
+    height: 62px;
+  }
+  .login-brand img {
+    width: 210px;
+    height: 62px;
+  }
+  .auth-wrap {
+    min-height: calc(100vh - 74px);
+  }
+  .auth-card {
+    padding: 25px;
+  }
+  .admin-layout {
+    grid-template-columns: 1fr;
+  }
+  .admin-sidebar {
+    padding: 10px;
+    flex-direction: row;
+    overflow-x: auto;
+  }
+  .admin-sidebar > .eyebrow {
+    display: none;
+  }
+  .admin-nav {
+    white-space: nowrap;
+  }
+  .admin-main {
+    padding: 25px 15px;
+  }
+  .stat-grid {
+    grid-template-columns: 1fr;
+  }
+  .panel-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+.admin-main h1 {
+    font-size: 34px;
+    font-weight: 800;
+}
+.admin-main .admin-subtitle {
+    font-size: 15px;
+    line-height: 1.7;
+}
+.admin-main .eyebrow {
+    font-size: 12px;
+}
+.admin-nav {
+    font-size: 14px;
+    font-weight: 600;
+    padding: 15px 12px;
+}
+/* Tarjetas de estadísticas */
+.stat-card span {
+    font-size: 14px;
+}
+.stat-card small {
+    font-size: 12px;
+}
+.stat-card strong {
+    font-size: 34px;
+}
+/* Títulos de los paneles */
+.admin-panel h2 {
+    font-size: 21px;
+}
+.panel-heading p {
+    font-size: 14px;
+}
+/* Botón nuevo servicio */
+.admin-page .panel-heading button:disabled {
+    opacity: 1;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 800;
+    background: linear-gradient(90deg, #7838e8, #bd36df);
+    border: 1px solid #bd73ff;
+    cursor: not-allowed;
+}
+/* Tabla de servicios */
+.admin-page th,
+.admin-page td {
+    font-size: 13px;
+    padding: 16px 12px;
+}
+.table-status {
+    font-size: 12px;
+}
+/* Categorías */
+.category-list span {
+    font-size: 13px;
+}
+/* Nota inferior */
+.prototype-note {
+    font-size: 12px;
+    line-height: 1.8;
+}
+}
